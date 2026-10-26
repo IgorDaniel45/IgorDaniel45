@@ -20,7 +20,7 @@ A few projects I've contributed pull requests to:
 
 | Project | Pull requests |
 | --- | --- |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | [fix: reuse compiled templates in thread-safe engine](https://github.com/projectdiscovery/nuclei/pull/7690) — Open |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | [fix: reuse compiled templates in thread-safe engine](https://github.com/projectdiscovery/nuclei/pull/7690) — Merged |
 | [kyverno/kyverno](https://github.com/kyverno/kyverno) | [fix(jmespath): preserve float64 precision in string conversion](https://github.com/kyverno/kyverno/pull/17536) — Open |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | [Add forecast confidence diagnostics](https://github.com/google-research/timesfm/pull/477) — Open |
 | [sapientinc/PRAXIST](https://github.com/sapientinc/PRAXIST) | [Graduate redaction module from Pyrefly excludes](https://github.com/sapientinc/PRAXIST/pull/47) — Merged |
